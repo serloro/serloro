@@ -116,7 +116,6 @@
   const initialLanguage = [url.searchParams.get("lang"), preferredLanguage(), "es"]
     .find(language => languages.includes(language));
   applyLanguage(initialLanguage);
-  selector.parentElement.hidden = false;
 
   selector.addEventListener("change", () => {
     const language = selector.value;
