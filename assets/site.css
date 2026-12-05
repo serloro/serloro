@@ -51,7 +51,7 @@ nav a:hover { text-decoration: underline; }
 .language-select {
   min-width: 8rem;
   min-height: 2.75rem;
-  padding-inline: .65rem;
+  padding: .65rem 1.15rem;
   border: 1px solid var(--accent);
   border-radius: .65rem;
   background: var(--surface);
@@ -143,5 +143,6 @@ nav a:hover { text-decoration: underline; }
   .wrap { width: calc(100% - 2rem); }
   .site-header nav { order: 1; flex-basis: 100%; }
   .site-header { column-gap: .5rem; }
+  .language-select { padding-inline: .85rem; }
   .gallery { grid-template-columns: minmax(0, 1fr); }
 }
