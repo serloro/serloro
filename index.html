@@ -3,108 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de Sergio López Romero, desarrollador de software Java en Valencia y creador de videojuegos con Unity.">
-  <title>Sergio López Romero · Desarrollador de software</title>
+  <meta name="description" data-i18n-content="portfolioMeta" content="Portfolio de Sergio López Romero, desarrollador de software Java en Valencia y creador de videojuegos con Unity.">
+  <title data-i18n="portfolioTitle">Sergio López Romero · Desarrollador de software</title>
   <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/i18n.js"></script>
 </head>
 <body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
   <header class="site-header wrap">
-    <a class="brand" href="./" aria-label="Sergio López Romero, inicio">serloro<span>.</span></a>
-    <nav aria-label="Principal">
-      <a href="#experiencia">Experiencia</a>
-      <a href="#videojuegos">Videojuegos</a>
-      <a href="#contacto">Contacto</a>
+    <a class="brand" data-local-page href="index.html" data-i18n-label="home" aria-label="Sergio López Romero, inicio">serloro<span>.</span></a>
+    <nav data-i18n-label="nav" aria-label="Principal">
+      <a href="#experiencia" data-i18n="experience">Experiencia</a>
+      <a href="#videojuegos" data-i18n="games">Videojuegos</a>
+      <a href="#contacto" data-i18n="contact">Contacto</a>
     </nav>
+    <select id="site-language" class="language-select" data-i18n-label="language" aria-label="Idioma" hidden>
+      <option value="es" lang="es">Español</option>
+      <option value="en" lang="en">English</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="pt" lang="pt">Português</option>
+      <option value="it" lang="it">Italiano</option>
+      <option value="fr" lang="fr">Français</option>
+    </select>
   </header>
   <main id="contenido" class="wrap">
     <section class="hero" aria-labelledby="nombre">
       <div>
-        <p class="eyebrow">Desarrollador de software · Valencia</p>
+        <p class="eyebrow" data-i18n="role">Desarrollador de software · Valencia</p>
         <h1 id="nombre">Sergio López<br>Romero<span>.</span></h1>
-        <p class="lead">Desarrollo aplicaciones empresariales con Java y creo videojuegos con Unity.</p>
+        <p class="lead" data-i18n="intro">Desarrollo aplicaciones empresariales con Java y creo videojuegos con Unity.</p>
         <div class="actions">
-          <a class="button" href="#experiencia">Ver experiencia</a>
-          <a class="button secondary" href="#videojuegos">Ver videojuegos</a>
+          <a class="button" href="#experiencia" data-i18n="seeExperience">Ver experiencia</a>
+          <a class="button secondary" href="#videojuegos" data-i18n="seeGames">Ver videojuegos</a>
         </div>
       </div>
       <aside class="profile">
         <p class="stat">15<span>+</span></p>
-        <p class="stat-label">años de experiencia</p>
-        <p>Combino la programación con el análisis de necesidades, la documentación técnica y funcional, y el trato directo con clientes.</p>
-        <ul class="tags" aria-label="Tecnologías principales"><li>Java</li><li>Spring</li><li>Hibernate</li></ul>
+        <p class="stat-label" data-i18n="years">años de experiencia</p>
+        <p data-i18n="profile">Combino la programación con el análisis de necesidades, la documentación técnica y funcional, y el trato directo con clientes.</p>
+        <ul class="tags" data-i18n-label="mainTech" aria-label="Tecnologías principales"><li>Java</li><li>Spring</li><li>Hibernate</li></ul>
       </aside>
     </section>
 
     <section id="videojuegos" class="section" aria-labelledby="titulo-videojuegos">
-      <h2 id="titulo-videojuegos">Videojuegos</h2>
+      <h2 id="titulo-videojuegos" data-i18n="games">Videojuegos</h2>
       <article class="feature">
-        <a class="feature-image" href="proyectos/one-life-100-years/index.html" aria-label="Ver ficha de One Life, 100 Years">
-          <img src="proyectos/one-life-100-years/media/portada.jpg" width="1024" height="500" alt="Arte de portada de One Life, 100 Years">
+        <a class="feature-image" data-local-page href="proyectos/one-life-100-years/index.html" data-i18n-label="gameLink" aria-label="Ver ficha de One Life, 100 Years">
+          <img src="proyectos/one-life-100-years/media/portada.jpg" width="1024" height="500" data-i18n-alt="cover" alt="Arte de portada de One Life, 100 Years">
         </a>
         <div class="feature-copy">
-          <p class="eyebrow">Proyecto personal · Unity · Android</p>
+          <p class="eyebrow" data-i18n="personal">Proyecto personal · Unity · Android</p>
           <h3 lang="en">One Life,<br>100 Years</h3>
-          <p>Un juego de acción con un objetivo claro. Llega a tu cumpleaños número 100 y supera tu mejor marca en cada intento.</p>
-          <a class="button" href="proyectos/one-life-100-years/index.html">Explorar el juego</a>
+          <p data-i18n="pitch">Un juego de acción con un objetivo claro. Llega a tu cumpleaños número 100 y supera tu mejor marca en cada intento.</p>
+          <a class="button" data-local-page href="proyectos/one-life-100-years/index.html" data-i18n="explore">Explorar el juego</a>
         </div>
       </article>
     </section>
 
     <section id="experiencia" class="section split" aria-labelledby="titulo-experiencia">
       <div>
-        <h2 id="titulo-experiencia">Experiencia profesional</h2>
-        <p>Desarrollo de software y soluciones para administraciones públicas.</p>
+        <h2 id="titulo-experiencia" data-i18n="work">Experiencia profesional</h2>
+        <p data-i18n="publicSector">Desarrollo de software y soluciones para administraciones públicas.</p>
       </div>
       <div class="timeline">
         <article>
-          <p class="eyebrow">Oct. 2018 – actualidad</p>
+          <p class="eyebrow" data-i18n="datesIndra">Oct. 2018 – actualidad</p>
           <h3>Indra Producción Software</h3>
-          <p>Desarrollo y evolución de aplicaciones Java, interlocución con clientes, análisis de necesidades y evaluación de presupuestos.</p>
+          <p data-i18n="indra">Desarrollo y evolución de aplicaciones Java, interlocución con clientes, análisis de necesidades y evaluación de presupuestos.</p>
         </article>
         <article>
-          <p class="eyebrow">Abr. 2015 – sep. 2018</p>
+          <p class="eyebrow" data-i18n="datesLabs">Abr. 2015 – sep. 2018</p>
           <h3>Indra Software Labs</h3>
-          <p>Desarrollo y mantenimiento de aplicaciones de negocio.</p>
+          <p data-i18n="labs">Desarrollo y mantenimiento de aplicaciones de negocio.</p>
         </article>
         <article>
-          <p class="eyebrow">Nov. 2007 – mar. 2015</p>
+          <p class="eyebrow" data-i18n="datesConsulting">Nov. 2007 – mar. 2015</p>
           <h3>Ingeniería de Software y Consulting</h3>
-          <p>Desarrollo de software y participación en proyectos de aplicaciones empresariales.</p>
+          <p data-i18n="consulting">Desarrollo de software y participación en proyectos de aplicaciones empresariales.</p>
         </article>
       </div>
     </section>
 
     <section class="section" aria-labelledby="titulo-proyectos">
-      <h2 id="titulo-proyectos">Proyectos profesionales</h2>
+      <h2 id="titulo-proyectos" data-i18n="projects">Proyectos profesionales</h2>
       <div class="cards">
-        <article><h3>Salud Pública</h3><p class="eyebrow">Generalitat Valenciana</p><p>Desarrollo de aplicaciones para el ámbito de la salud pública.</p></article>
-        <article><h3>GUSITE, ROLSAC y ROLSAC2</h3><p class="eyebrow">Govern de les Illes Balears</p><p>Aplicaciones y servicios para la Administración pública balear.</p></article>
-        <article><h3>GVA Web Familia</h3><p class="eyebrow">Generalitat Valenciana</p><p>Participación en un proyecto orientado al uso desde dispositivos móviles.</p></article>
+        <article><h3 data-i18n="health">Salud Pública</h3><p class="eyebrow">Generalitat Valenciana</p><p data-i18n="healthDescription">Desarrollo de aplicaciones para el ámbito de la salud pública.</p></article>
+        <article><h3 data-i18n="balearic">GUSITE, ROLSAC y ROLSAC2</h3><p class="eyebrow">Govern de les Illes Balears</p><p data-i18n="balearicDescription">Aplicaciones y servicios para la Administración pública balear.</p></article>
+        <article><h3>GVA Web Familia</h3><p class="eyebrow">Generalitat Valenciana</p><p data-i18n="family">Participación en un proyecto orientado al uso desde dispositivos móviles.</p></article>
       </div>
     </section>
 
     <section class="section split" aria-labelledby="titulo-formacion">
       <div>
-        <h2 id="titulo-formacion">Formación</h2>
+        <h2 id="titulo-formacion" data-i18n="education">Formación</h2>
         <ul class="details">
-          <li>Ingeniería Técnica en Informática de Gestión</li>
-          <li>Máster en Ingeniería de Software, Métodos Formales y Sistemas de Información</li>
-          <li>Inglés B2 · First Certificate in English, Cambridge English</li>
+          <li data-i18n="degree">Ingeniería Técnica en Informática de Gestión</li>
+          <li data-i18n="masters">Máster en Ingeniería de Software, Métodos Formales y Sistemas de Información</li>
+          <li data-i18n="english">Inglés B2 · First Certificate in English, Cambridge English</li>
         </ul>
       </div>
       <div>
-        <h2>Tecnologías</h2>
+        <h2 data-i18n="technologies">Tecnologías</h2>
         <ul class="tags"><li>Java</li><li>Spring</li><li>Hibernate</li><li>ZK</li><li>JSF</li><li>Git</li><li>Maven</li><li>WordPress</li><li>Unity</li></ul>
-        <p>También creo sitios web y portfolios en WordPress.</p>
+        <p data-i18n="wordpress">También creo sitios web y portfolios en WordPress.</p>
       </div>
     </section>
 
     <section id="contacto" class="section contact" aria-labelledby="titulo-contacto">
-      <h2 id="titulo-contacto">Contacto</h2>
+      <h2 id="titulo-contacto" data-i18n="contact">Contacto</h2>
       <a class="button" href="mailto:serloro@gmail.com">serloro@gmail.com</a>
     </section>
   </main>
-  <footer class="wrap site-footer"><span>Sergio López Romero</span><a href="#contenido">Volver arriba</a></footer>
+  <footer class="wrap site-footer"><span>Sergio López Romero</span><a href="#contenido" data-i18n="top">Volver arriba</a></footer>
 </body>
 </html>

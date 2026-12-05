@@ -32,12 +32,22 @@ h1 span, .brand span, .stat span { color: var(--accent); }
   gap: .75rem 2rem;
   padding-block: 1.15rem;
 }
-.site-header { border-bottom: 1px solid var(--line); }
+.site-header { border-bottom: 1px solid var(--line); gap: .75rem 1rem; }
 .site-footer { color: var(--muted); }
 .brand { font-size: 1.55rem; font-weight: 850; letter-spacing: -.07em; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; column-gap: clamp(.85rem, 3vw, 2rem); }
 nav a { padding-block: .4rem; text-decoration: none; color: var(--muted); font-weight: 600; }
 nav a:hover { text-decoration: underline; }
+.language-select {
+  max-width: 100%;
+  padding: .35rem .5rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.language-select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem 1rem; background: var(--surface); z-index: 1; }
 .skip:not(:focus) { clip-path: inset(50%); }
 
