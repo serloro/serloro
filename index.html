@@ -17,14 +17,17 @@
       <a href="#videojuegos" data-i18n="games">Videojuegos</a>
       <a href="#contacto" data-i18n="contact">Contacto</a>
     </nav>
-    <select id="site-language" class="language-select" data-i18n-label="language" aria-label="Idioma" hidden>
-      <option value="es" lang="es">Español</option>
-      <option value="en" lang="en">English</option>
-      <option value="de" lang="de">Deutsch</option>
-      <option value="pt" lang="pt">Português</option>
-      <option value="it" lang="it">Italiano</option>
-      <option value="fr" lang="fr">Français</option>
-    </select>
+    <div class="language-picker" hidden>
+      <span class="language-globe" aria-hidden="true"></span>
+      <select id="site-language" class="language-select" data-i18n-label="language" aria-label="Idioma">
+        <option value="es" lang="es">Español</option>
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="pt" lang="pt">Português</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="fr" lang="fr">Français</option>
+      </select>
+    </div>
   </header>
   <main id="contenido" class="wrap">
     <section class="hero" aria-labelledby="nombre">
